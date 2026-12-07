@@ -115,7 +115,7 @@ class VFS:
         self.cwd = node
 
     def get_pwd(self):
-        """Получить текущий путь."""
+        """Получить текущий путь (для команды pwd)."""
         if self.cwd == self.root:
             return "/"
         parts = []
